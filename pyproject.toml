@@ -1,0 +1,21 @@
+[project]
+name = "agentic-ai-learning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "black>=26.10.1",
+    "isort>=9.0.2",
+    "langchain>=1.5.2",
+    "langchain-nvidia-ai-endpoints>=1.5.0",
+    "langgraph>=1.2.25",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+agentic-ai-learning = "agentic_ai_learning:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
